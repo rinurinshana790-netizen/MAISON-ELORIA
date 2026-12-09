@@ -1,0 +1,306 @@
+.site-shell-standalone{width:100%;max-width:none;min-height:100vh;padding:0;border:0;justify-content:center;background:#fcf9f3}
+.figma-register-layout{width:min(1184px,calc(100% - 64px));min-height:min(848px,calc(100vh - 48px));margin:24px auto;display:grid;grid-template-columns:minmax(0,560px) 456px;align-items:center;justify-content:space-between;gap:40px}
+.figma-register-photo{height:620px;overflow:hidden;background:#e8e1d7;box-shadow:0 1px 2px #1c1a170d}
+.figma-register-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.figma-register-layout .auth-card{width:456px;min-height:797px;margin:0;padding:48px 48px 44px;border:0;border-radius:0;background:#fff;box-shadow:0 16px 40px -16px #1c1a170f;display:flex;flex-direction:column}
+.figma-register-layout .eyebrow{display:none}
+.figma-register-layout .auth-card h1{margin:0 0 7px;font:400 44px/1.18 'Playfair Display',serif;letter-spacing:-.4px;color:#1c1c18}
+.figma-register-layout .auth-subtitle{margin:0 0 32px;font-size:15px;font-weight:300;line-height:1.7;color:#4b463f}
+.figma-register-layout .auth-card form{display:flex;flex-direction:column;gap:24px}
+.figma-register-layout .field{gap:4px;margin:0}
+.figma-register-layout .field>span{font-size:10px;letter-spacing:1.2px;text-transform:uppercase;color:#4b463f}
+.figma-register-layout .field input{height:50.6px;padding:0 12px;border:0;border-bottom:1px solid #dedbd5;border-radius:0;background:#faf9f7;font-size:14px;font-weight:300}
+.figma-register-layout .marketing-check{display:flex;align-items:flex-start;gap:9px;margin:2px 0 0;font-size:9px;line-height:1.5;color:#4b463f}
+.figma-register-layout .marketing-check input,.admin-remember input{flex:0 0 auto;width:13px;height:13px;margin:1px 0 0;accent-color:#090909}
+.figma-register-layout .button{height:46px;margin:0;border:0;border-radius:0;background:#050505;color:#fff;font-size:10px;font-weight:500;letter-spacing:1.1px;text-transform:uppercase}
+.figma-register-layout .button:hover,.admin-submit:hover{background:#302a23}
+.figma-register-layout .auth-footer{margin-top:auto;padding-top:24px;border-top:1px solid #efede8;font-size:9px;letter-spacing:.5px;text-transform:uppercase;color:#4b463f}
+.figma-register-layout .auth-footer a{margin-left:8px;color:#8e4d2e;letter-spacing:1px}
+.figma-register-layout .auth-card form .field{margin-bottom:0}
+.figma-login-layout{width:min(1184px,calc(100% - 64px));min-height:min(848px,calc(100vh - 48px));margin:24px auto;display:grid;grid-template-columns:minmax(0,560px) 456px;align-items:center;justify-content:space-between;gap:40px}
+.figma-login-photo{height:620px;overflow:hidden;background:#e8e1d7;box-shadow:0 1px 2px #1c1a170d}
+.figma-login-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.figma-login-layout .auth-card{width:456px;min-height:626px;margin:0;padding:48px;border:0;border-radius:0;background:#fff;box-shadow:0 16px 40px -16px #1c1a170f;display:flex;flex-direction:column}
+.figma-login-layout .eyebrow{display:none}
+.figma-login-layout .auth-card h1{margin:0 0 7px;font:400 44px/1.18 'Playfair Display',serif;letter-spacing:-.4px;color:#1c1c18}
+.figma-login-layout .auth-subtitle{margin:0 0 32px;font-size:15px;font-weight:300;line-height:1.7;color:#4b463f}
+.figma-login-layout .auth-card form{display:flex;flex-direction:column;gap:24px}
+.figma-login-layout .field{gap:4px;margin:0}
+.figma-login-layout .field>span{font-size:10px;letter-spacing:1.2px;text-transform:uppercase;color:#4b463f}
+.figma-login-layout .field input{height:50.6px;padding:0 12px;border:0;border-bottom:1px solid #dedbd5;border-radius:0;background:#faf9f7;font-size:14px;font-weight:300}
+.figma-login-layout .login-password-row{position:relative}
+.figma-login-layout .login-password-row>.field{width:100%}
+.figma-login-layout .login-password-row>a{position:absolute;right:0;top:0;color:#8e4d2e;font-size:9px;letter-spacing:.7px;text-transform:uppercase}
+.figma-login-layout .button{height:46px;margin:0;border:0;border-radius:0;background:#050505;color:#fff;font-size:10px;font-weight:500;letter-spacing:1.1px;text-transform:uppercase}
+.figma-login-layout .button:hover{background:#302a23}
+.figma-login-layout .auth-footer{margin-top:auto;padding-top:24px;border-top:1px solid #efede8;font-size:9px;letter-spacing:.5px;text-transform:uppercase;color:#4b463f}
+.figma-login-layout .auth-footer a{margin-left:8px;color:#8e4d2e;letter-spacing:1px}
+.eloria-brand{font-family:'Playfair Display',serif;font-size:13px;font-weight:500;letter-spacing:2px}
+.eloria-monogram{display:grid;place-items:center;width:25px;height:25px;margin-right:9px;border:1px solid #98744e;border-radius:50%;font-size:13px;letter-spacing:0;color:#8e4d2e}
+.avatar img{width:100%;height:100%;border-radius:inherit;object-fit:cover}
+.admin-login-view{width:100%;min-height:100vh;display:flex;flex-direction:column;justify-content:space-between;padding:0 5%;background:#fcf9f3}
+.admin-login-meta{display:flex;justify-content:space-between;padding:32px 0 0;color:#7c766e;font-size:10px;letter-spacing:1px;text-transform:uppercase}
+.admin-login-card{width:min(1024px,100%);min-height:830px;margin:22px auto;display:grid;grid-template-columns:41.67% 58.33%;background:#f6f3ed;box-shadow:0 20px 25px -5px #0002,0 8px 10px -6px #0002}
+.admin-login-photo{position:relative;min-height:830px;overflow:hidden;padding:48px;display:flex;flex-direction:column;justify-content:space-between;background:#29251e;color:#fcf9f3}
+.admin-login-photo>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.admin-login-photo:after{position:absolute;inset:0;content:'';background:linear-gradient(180deg,#1d1b1866 10%,transparent 35%,#1d1b18e6 100%)}
+.admin-photo-top,.admin-photo-copy{position:relative;z-index:1}
+.admin-photo-top{display:flex;justify-content:space-between;gap:12px;font-size:8px;letter-spacing:.8px}
+.admin-photo-copy{margin-top:auto}
+.photo-pill{display:inline-block;padding:6px 9px;background:#fcf9f326;backdrop-filter:blur(12px);font-size:8px;letter-spacing:.9px}
+.photo-pill:first-letter{color:#ffdea4}
+.admin-photo-copy h2{max-width:315px;margin:13px 0 12px;font:500 23px/1.28 'Playfair Display',serif;color:#fcf9f3}
+.admin-photo-copy small{color:#fcf9f3b5;font-size:7px;letter-spacing:.85px}
+.admin-login-form{padding:64px;align-self:stretch;background:#fff}
+.admin-form-brand{display:flex;justify-content:space-between;align-items:center;gap:12px;height:36px;margin-bottom:11px}
+.admin-form-brand span{height:36px;display:flex;align-items:center;padding:0 12px;background:#f1eee8;color:#302c26;font-size:9px;letter-spacing:.9px}
+.admin-form-brand small{color:#827b71;font-size:8px;letter-spacing:.7px}
+.admin-login-form h1{margin:0 0 8px;font:400 44px/1.2 'Playfair Display',serif;letter-spacing:-.5px;color:#1c1c18}
+.admin-login-form>p{max-width:420px;margin:0 0 27px;color:#4b463f;font-size:15px;font-weight:300;line-height:1.8}
+.admin-login-form form>.field{margin:0 0 18px}
+.admin-login-form .field>span{font-size:8px;letter-spacing:.9px;text-transform:uppercase}
+.admin-login-form .field input{height:53.6px;padding:0 16px;border:0;border-radius:0;background:#f6f3ed;font-size:13px}
+.admin-password-field>div{display:flex;align-items:center;background:#f6f3ed}.admin-password-field>div input{flex:1;min-width:0}.admin-password-field>div button{align-self:stretch;border:0;background:transparent;padding:0 13px;color:#746e64;font-size:9px}
+.admin-remember{display:flex;align-items:flex-start;gap:9px;margin:6px 0 24px;color:#5a554d;font-size:10px;line-height:1.5}
+.admin-submit{width:100%;height:46px;border:0;border-radius:0;background:#050505;color:#fff;font-size:10px;letter-spacing:1px;text-transform:uppercase}
+.admin-security-note{display:flex;flex-direction:column;gap:7px;margin-top:25px;padding:14px;background:#f5f2ec;color:#5d584f}
+.admin-security-note strong{font-size:8px;letter-spacing:.3px}
+.admin-security-note span{padding-left:20px;font-size:10px;line-height:1.65}
+.admin-auth-footer{padding:14px 0 24px;color:#c0b9b0;text-align:center;font-size:8px;letter-spacing:1px}
+.signup-divider{height:17px;margin:0 0 5px;display:flex;align-items:center;gap:16px;color:#7b756d;font-size:8px;letter-spacing:1px}.signup-divider:before,.signup-divider:after{height:1px;flex:1;content:'';background:#e9e5df}.google-signup{height:34px;display:flex;align-items:center;justify-content:center;gap:11px;border:1px solid #e8e4dd;border-radius:0;background:#f6f3ed;color:#282722;font-size:8px;letter-spacing:.7px;text-transform:uppercase}.google-signup:hover{background:#efebe4}.google-g{font-size:13px;font-weight:700;text-transform:none}
+@media(max-width:900px){.figma-register-layout,.figma-login-layout{grid-template-columns:minmax(0,1fr) minmax(360px,456px);gap:28px}.figma-register-photo,.figma-login-photo{height:560px}.figma-register-layout .auth-card,.figma-login-layout .auth-card{width:100%;padding:38px}.admin-login-card{grid-template-columns:39% 61%}.admin-login-form{padding:38px 32px}}
+@media(max-width:640px){.figma-register-layout,.figma-login-layout{width:100%;min-height:100vh;margin:0;padding:20px;display:flex;flex-direction:column;justify-content:center;gap:0}.figma-register-photo,.figma-login-photo{width:100%;height:230px}.figma-register-layout .auth-card,.figma-login-layout .auth-card{width:100%;min-height:740px;padding:27px 24px}.figma-register-layout .auth-card h1,.figma-login-layout .auth-card h1{font-size:32px}.figma-register-layout .auth-subtitle,.figma-login-layout .auth-subtitle{margin-bottom:17px}.figma-register-layout .auth-footer,.figma-login-layout .auth-footer{margin-top:auto;padding-top:18px}.admin-login-view{padding:0 18px}.admin-login-meta{padding:19px 0;font-size:7px}.admin-login-card{min-height:0;display:flex;flex-direction:column;margin:16px auto}.admin-login-photo{min-height:270px;padding:23px}.admin-photo-copy h2{font-size:20px}.admin-login-form{padding:28px 23px}.admin-login-form h1{font-size:34px}.admin-auth-footer{font-size:7px;line-height:1.6}}
+.password-input-wrap{position:relative;width:100%}.password-input-wrap input{width:100%;padding-right:46px!important}.password-toggle{position:absolute;top:0;right:0;height:100%;width:42px;display:grid;place-items:center;border:0;background:transparent;color:#77736c}.password-toggle:hover{color:#1c1c18}.password-toggle svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.google-signin-wrap{width:100%;min-height:40px;display:flex;flex-direction:column;align-items:center;gap:6px}.google-signin-button{width:100%;min-height:40px;display:flex;justify-content:center}.google-signin-button iframe{max-width:100%}.google-signin-button.is-busy{pointer-events:none;opacity:.65}.google-signin-wrap>small{color:#9a493a;font-size:10px;text-align:center}
+
+/* MAISON ELORIA - DUSTY ROSE AUTH THEME */
+
+.site-shell-standalone {
+  background: #E5CED2;
+}
+
+.figma-login-layout,
+.figma-register-layout {
+  background: #E5CED2;
+}
+
+.figma-login-photo,
+.figma-register-photo {
+  background: #EBD9DC;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.figma-login-layout .auth-card,
+.figma-register-layout .auth-card {
+  background: #F0E3E5;
+  border: 1px solid #D9BFC4;
+  border-radius: 12px;
+  box-shadow: 0 18px 45px #6B41421A;
+}
+
+.figma-login-layout .auth-card h1,
+.figma-register-layout .auth-card h1 {
+  color: #29231E;
+}
+
+.figma-login-layout .field input,
+.figma-register-layout .field input {
+  background: #F8EFF0;
+  border: 1px solid #D8BFC3;
+  border-radius: 5px;
+  color: #29231E;
+}
+
+.figma-login-layout .field input:focus,
+.figma-register-layout .field input:focus {
+  outline: 1px solid #965536;
+  border-color: #965536;
+}
+
+.figma-login-layout .button,
+.figma-register-layout .button {
+  background: #965536;
+  color: #fff;
+  border-radius: 5px;
+}
+
+.figma-login-layout .button:hover,
+.figma-register-layout .button:hover {
+  background: #75412D;
+}
+
+.figma-login-layout .auth-footer,
+.figma-register-layout .auth-footer {
+  border-color: #DEC9CC;
+}
+
+.figma-login-layout .auth-footer a,
+.figma-register-layout .auth-footer a,
+.figma-login-layout .login-password-row > a {
+  color: #965536;
+}
+
+.figma-login-layout .signup-divider:before,
+.figma-login-layout .signup-divider:after,
+.figma-register-layout .signup-divider:before,
+.figma-register-layout .signup-divider:after {
+  background: #D8BFC3;
+}
+
+.figma-login-layout .google-signup,
+.figma-register-layout .google-signup {
+  background: #F8EFF0;
+  border: 1px solid #D8BFC3;
+  border-radius: 5px;
+}
+
+@media (max-width: 640px) {
+  .figma-login-layout,
+  .figma-register-layout {
+    background: #E5CED2;
+  }
+}
+
+/* REGISTER PAGE IMAGE AND LAYOUT FIX */
+
+.figma-register-layout {
+  width: min(1184px, calc(100% - 64px));
+  min-height: min(848px, calc(100vh - 48px));
+  margin: 24px auto;
+  display: grid;
+  grid-template-columns: minmax(0, 560px) 456px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.figma-register-photo {
+  width: 100%;
+  height: 620px;
+  display: block;
+  overflow: hidden;
+  background: #EBD9DC;
+}
+
+.figma-register-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.figma-register-layout .auth-card {
+  width: 456px;
+  min-height: 626px;
+  margin: 0;
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 900px) {
+  .figma-register-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(360px, 456px);
+    gap: 28px;
+  }
+
+  .figma-register-photo {
+    height: 560px;
+  }
+
+  .figma-register-layout .auth-card {
+    width: 100%;
+    padding: 38px;
+  }
+}
+
+@media (max-width: 640px) {
+  .figma-register-layout {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0;
+  }
+
+  .figma-register-photo {
+    width: 100%;
+    height: 230px;
+  }
+
+  .figma-register-layout .auth-card {
+    width: 100%;
+    min-height: 740px;
+    padding: 27px 24px;
+  }
+}
+
+.eloria-404-page {
+  min-height: 65vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  background: #faf6f5;
+  text-align: center;
+}
+
+.eloria-404-content {
+  max-width: 600px;
+  padding: 50px 20px;
+}
+
+.eloria-404-label {
+  color: #9b7180;
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+
+.eloria-404-content h1 {
+  margin: 20px 0 0;
+  color: #713b4c;
+  font-family: Georgia, serif;
+  font-size: clamp(90px, 15vw, 150px);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.eloria-404-content h2 {
+  margin: 20px 0 12px;
+  color: #492b35;
+  font-family: Georgia, serif;
+  font-size: clamp(27px, 4vw, 38px);
+  font-weight: 400;
+}
+
+.eloria-404-content p {
+  margin: 0 auto 32px;
+  color: #817078;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.eloria-404-button {
+  display: inline-block;
+  padding: 16px 32px;
+  background: #713b4c;
+  border: 1px solid #713b4c;
+  color: #fff;
+  text-decoration: none;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  transition: 0.3s ease;
+}
+
+.eloria-404-button:hover {
+  background: #542b39;
+  border-color: #542b39;
+}
+

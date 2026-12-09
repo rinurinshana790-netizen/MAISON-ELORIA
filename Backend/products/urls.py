@@ -1,0 +1,264 @@
+
+from django.urls import path
+from .views import (
+    ProductListView,
+    ProductDetailView,
+    OrderCreateView,
+    MyOrderListView,
+    MyOrderDetailView,
+    OrderCancelView,
+    OrderReturnRequestView,
+    CategoryListCreateView,
+    CategoryDetailView,
+    CategoryDeleteView,
+    AdminProductListCreateView,
+    AdminProductDetailView,
+    AdminProductDeleteView,
+    AdminProductImageDeleteView,
+    AdminOrderListView,
+    AdminOrderDetailView,
+    OrderInvoiceView,
+    RazorpayOrderCreateView,
+    RazorpayPaymentVerifyView,
+    RazorpayPaymentFailureView,
+    RazorpayPaymentRetryView,
+    AdminDeletedCategoryListView,
+    AdminCategoryRestoreView,
+    AdminDeletedProductListView,
+    AdminProductRestoreView,
+    CouponValidateView,
+    AvailableCouponListView,
+    AdminCouponListCreateView,
+    AdminCouponDetailView,
+    AdminReturnRequestListView,
+    AdminReturnDecisionView,
+    ProductReviewListCreateView,
+    CustomerProductReviewUpdateView,
+    AdminReviewListView,
+    AdminReviewDeleteView,
+    AdminOfferListCreateView,
+    AdminOfferDetailView,
+    AdminDashboardView,
+    AdminSalesReportView,
+    AdminStoreSettingsView,
+    WalletView,
+)
+
+urlpatterns = [
+    path(
+        'products/',
+        ProductListView.as_view(),
+        name='product_list',
+    ),
+    path(
+        'products/<int:pk>/',
+        ProductDetailView.as_view(),
+        name='product_detail',
+    ),
+    path(
+        'orders/create/',
+        OrderCreateView.as_view(),
+        name='order_create',
+    ),
+    path(
+        'categories/',
+        CategoryListCreateView.as_view(),
+        name='category_list_create',
+    ),
+    path(
+        'categories/<int:pk>/',
+        CategoryDetailView.as_view(),
+        name='category_detail',
+    ),
+    path(
+        'categories/<int:pk>/delete/',
+        CategoryDeleteView.as_view(),
+        name='category_delete',
+    ),
+    path(
+        'admin/products/',
+        AdminProductListCreateView.as_view(),
+        name='admin_product_list_create',
+    ),
+    path(
+        'admin/products/<int:pk>/',
+        AdminProductDetailView.as_view(),
+        name='admin_product_detail',
+    ),
+    path(
+        'admin/products/<int:pk>/delete/',
+        AdminProductDeleteView.as_view(),
+        name='admin_product_delete',
+    ),
+    path(
+        'admin/product-images/<int:pk>/delete/',
+        AdminProductImageDeleteView.as_view(),
+        name='admin_product_image_delete',
+    ),
+    path(
+        'admin/orders/',
+        AdminOrderListView.as_view(),
+        name='admin_order_list',
+    ),
+    path(
+        'admin/orders/<int:pk>/',
+        AdminOrderDetailView.as_view(),
+        name='admin_order_detail',
+    ),
+    path(
+        'orders/',
+        MyOrderListView.as_view(),
+        name='my_orders',
+    ),
+    path(
+        'orders/<int:pk>/',
+        MyOrderDetailView.as_view(),
+        name='my_order_detail',
+    ),
+    path(
+        'orders/<int:pk>/cancel/',
+        OrderCancelView.as_view(),
+        name='order_cancel',
+    ),
+    path(
+        'orders/<int:pk>/return/',
+        OrderReturnRequestView.as_view(),
+        name='order_return_request',
+    ),
+    path(
+        'orders/<int:pk>/invoice/',
+        OrderInvoiceView.as_view(),
+        name='order_invoice',
+    ),
+    path(
+        'orders/razorpay/create/',
+        RazorpayOrderCreateView.as_view(),
+        name='razorpay_order_create',
+    ),
+    path(
+        'orders/<int:pk>/razorpay/verify/',
+        RazorpayPaymentVerifyView.as_view(),
+        name='razorpay_payment_verify',
+    ),
+    path(
+        'orders/<int:pk>/razorpay/failed/',
+        RazorpayPaymentFailureView.as_view(),
+        name='razorpay_payment_failed',
+    ),
+    path(
+        'orders/<int:pk>/razorpay/retry/',
+        RazorpayPaymentRetryView.as_view(),
+        name='razorpay_payment_retry',
+    ),
+    path(
+    'admin/categories/deleted/',
+    AdminDeletedCategoryListView.as_view(),
+    name='admin_deleted_categories',
+),
+path(
+    'admin/categories/<int:pk>/restore/',
+    AdminCategoryRestoreView.as_view(),
+    name='admin_category_restore',
+),
+path(
+    'admin/products/deleted/',
+    AdminDeletedProductListView.as_view(),
+    name='admin_deleted_products',
+),
+path(
+    'admin/products/<int:pk>/restore/',
+    AdminProductRestoreView.as_view(),
+    name='admin_product_restore',
+),
+    # COUPON URLS
+    path(
+        'coupons/validate/',
+        CouponValidateView.as_view(),
+        name='coupon_validate',
+    ),
+    path(
+    'coupons/available/',
+    AvailableCouponListView.as_view(),
+    name='available_coupons',
+),
+    path(
+        'admin/coupons/',
+        AdminCouponListCreateView.as_view(),
+        name='admin_coupon_list_create',
+    ),
+    path(
+        'admin/coupons/<int:pk>/',
+        AdminCouponDetailView.as_view(),
+        name='admin_coupon_detail',
+    ),
+    path(
+    'admin/return-requests/',
+    AdminReturnRequestListView.as_view(),
+    name='admin_return_requests',
+),
+path(
+    'admin/return-requests/<int:pk>/',
+    AdminReturnDecisionView.as_view(),
+    name='admin_return_request_action'
+),
+    # CUSTOMER REVIEW URLS
+    path(
+        'products/<int:pk>/reviews/',
+        ProductReviewListCreateView.as_view(),
+        name='product_reviews',
+    ),
+    path(
+        'reviews/<int:pk>/',
+        CustomerProductReviewUpdateView.as_view(),
+        name='customer_review_update',
+    ),
+
+    # ADMIN REVIEW URLS
+    path(
+        'admin/reviews/',
+        AdminReviewListView.as_view(),
+        name='admin_review_list',
+    ),
+    path(
+        'admin/reviews/<int:pk>/',
+        AdminReviewDeleteView.as_view(),
+        name='admin_review_delete',
+    ),
+        # ADMIN OFFER URLS
+    path(
+        'admin/offers/',
+        AdminOfferListCreateView.as_view(),
+        name='admin_offer_list_create',
+    ),
+    path(
+        'admin/offers/<int:pk>/',
+        AdminOfferDetailView.as_view(),
+        name='admin_offer_detail',
+    ), 
+        # ADMIN DASHBOARD
+    path(
+        'admin/dashboard/',
+        AdminDashboardView.as_view(),
+        name='admin_dashboard',
+    ),
+
+    # ADMIN SALES REPORT
+    path(
+        'admin/sales-report/',
+        AdminSalesReportView.as_view(),
+        name='admin_sales_report',
+    ),
+
+    # ADMIN STORE SETTINGS
+    path(
+        'admin/settings/',
+        AdminStoreSettingsView.as_view(),
+        name='admin_store_settings',
+    ),
+   
+    path(
+        'wallet/',
+        WalletView.as_view(),
+        name='customer_wallet',
+    ),
+]

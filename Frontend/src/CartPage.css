@@ -1,0 +1,157 @@
+
+.cart-page {
+  min-height: 80vh;
+  padding: 60px 7%;
+  background: #fcf9f3;
+  color: #1c1c18;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.cart-page h1 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  font-weight: 400;
+  margin-bottom: 40px;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 20px 0;
+  border-bottom: 1px solid #ded9cf;
+}
+
+.cart-item img {
+  width: 120px;
+  height: 140px;
+  object-fit: cover;
+  background: #f0ece4;
+}
+
+.cart-item-info {
+  flex: 1;
+}
+
+.cart-item-info h3 {
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.cart-item-info p {
+  font-size: 14px;
+}
+
+.cart-quantity {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 15px 0;
+}
+
+.cart-quantity button {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #bdb7aa;
+  background: transparent;
+  cursor: pointer;
+}
+
+.cart-quantity button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.cart-remove {
+  border: none;
+  background: transparent;
+  text-decoration: underline;
+  cursor: pointer;
+  color: #77736c;
+  font-size: 12px;
+}
+
+.cart-total {
+  margin-top: 35px;
+  padding-top: 20px;
+  border-top: 1px solid #ded9cf;
+  text-align: right;
+}
+
+.cart-total h2 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+
+@media (max-width: 600px) {
+  .cart-page {
+    padding: 35px 5%;
+  }
+
+  .cart-item {
+    gap: 15px;
+    align-items: flex-start;
+  }
+
+  .cart-item img {
+    width: 90px;
+    height: 110px;
+  }
+
+  .cart-item > strong {
+    font-size: 13px;
+  }
+}
+
+.cart-stock-warning {
+  color: #a33b32;
+  font-size: 13px;
+  margin: 8px 0;
+}
+
+.cart-quantity button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+
+}
+.cart-checkout-button {
+  display: block;
+  margin: 25px 0 40px auto;
+  padding: 15px 35px;
+  background: #24241f;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+.cart-checkout-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+/* FULL WIDTH CART PAGE */
+
+.cart-page {
+  min-height: 80vh;
+  width: 100%;
+  padding: 60px 3%;
+  box-sizing: border-box;
+  background: #fcf9f3;
+  color: #1c1c18;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.cart-items {
+  width: 100%;
+}
+
+.cart-item {
+  width: 100%;
+  box-sizing: border-box;
+}

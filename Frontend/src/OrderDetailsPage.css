@@ -1,0 +1,570 @@
+
+.order-details-page {
+  min-height: 70vh;
+  padding: 55px 8%;
+  background: #fcf9f3;
+  color: #1c1c18;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.order-back-button {
+  background: none;
+  border: none;
+  color: #8a7048;
+  font-size: 13px;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+.order-details-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.order-details-heading > p {
+  color: #a58b63;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.order-details-heading h1 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  font-weight: 400;
+  margin: 12px 0;
+}
+
+.order-details-heading span {
+  color: #77736c;
+  font-size: 13px;
+}
+
+.order-detail-section {
+  max-width: 900px;
+  margin: 0 auto 22px;
+  padding: 28px;
+  background: #fff;
+  border: 1px solid #e9e3d8;
+}
+
+.order-detail-section h2 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: 400;
+  margin: 0 0 22px;
+}
+
+.order-product {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 0;
+  border-bottom: 1px solid #eee9e1;
+}
+
+.order-product:last-child {
+  border-bottom: none;
+}
+
+.order-product img {
+  width: 85px;
+  height: 100px;
+  object-fit: cover;
+  background: #f5f1e9;
+}
+
+.order-product-info {
+  flex: 1;
+}
+
+.order-product-info h3 {
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-weight: 400;
+}
+
+.order-product-info p,
+.order-payment p,
+.order-delivery-address p {
+  color: #77736c;
+  font-size: 13px;
+  margin: 7px 0;
+}
+
+.order-product > strong {
+  font-size: 14px;
+}
+
+.order-delivery-address strong {
+  font-size: 14px;
+}
+
+.order-payment h3 {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: 400;
+  margin-top: 22px;
+}
+
+@media (max-width: 600px) {
+  .order-details-page {
+    padding: 35px 5%;
+  }
+
+  .order-detail-section {
+    padding: 20px;
+  }
+
+  .order-product {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .order-product img {
+    width: 65px;
+    height: 80px;
+  }
+}
+
+.order-tracking {
+  margin-bottom: 30px;
+}
+
+.tracking-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 25px;
+}
+
+.tracking-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  position: relative;
+  min-height: 65px;
+}
+
+.tracking-step:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: 16px;
+  top: 34px;
+  height: 31px;
+  width: 2px;
+  background: #ded4cc;
+}
+
+.tracking-marker {
+  width: 34px;
+  height: 34px;
+  min-width: 34px;
+  border: 1px solid #cbbdb2;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #98765f;
+  font-size: 13px;
+  background: #fff;
+  z-index: 1;
+}
+
+.tracking-step.completed .tracking-marker {
+  background: #985735;
+  color: #fff;
+  border-color: #985735;
+}
+
+.tracking-step.completed:not(:last-child)::after {
+  background: #985735;
+}
+
+.tracking-step-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-top: 7px;
+}
+
+.tracking-step-info strong {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.tracking-step.current .tracking-step-info strong {
+  color: #985735;
+}
+
+.tracking-step-info span {
+  font-size: 11px;
+  color: #98765f;
+}
+
+.tracking-cancelled {
+  padding: 20px;
+  background: #f8eeee;
+  color: #a33b3b;
+}
+
+.tracking-cancelled p {
+  margin-bottom: 0;
+}
+
+.tracking-refresh-note {
+  color: #887d75;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+/* ===== ORDER DETAILS PAGE - MAISON ELORIA ===== */
+
+.order-details-page {
+  max-width: 1050px;
+  min-height: 75vh;
+  margin: 0 auto;
+  padding: 65px 6% 100px;
+  background: #faf7f4;
+  color: #50383d;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.order-back-button {
+  border: 1px solid #d9c5c2;
+  background: transparent;
+  color: #78545a;
+  padding: 11px 17px;
+  font-size: 11px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.order-back-button:hover {
+  background: #70484f;
+  color: #fff;
+  border-color: #70484f;
+}
+
+.order-details-heading {
+  text-align: center;
+  padding: 45px 15px 40px;
+  border-bottom: 1px solid #e9dedb;
+  margin-bottom: 35px;
+}
+
+.order-details-heading > p {
+  color: #9a6d72;
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.order-details-heading h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(34px, 5vw, 48px);
+  font-weight: 400;
+  color: #50383d;
+  margin: 12px 0;
+}
+
+.order-details-heading span {
+  color: #88777a;
+  font-size: 12px;
+}
+
+.order-detail-section {
+  background: #fffdfb;
+  border: 1px solid #eadfdb;
+  padding: 28px 30px;
+  margin-bottom: 22px;
+}
+
+.order-detail-section h2 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: 400;
+  color: #50383d;
+  margin: 0 0 22px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee6e2;
+}
+
+/* TRACKING */
+
+.tracking-timeline {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 0;
+}
+
+.tracking-step {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  color: #aa9998;
+}
+
+.tracking-marker {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #d9c5c2;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  background: #fffdfb;
+}
+
+.tracking-step.completed .tracking-marker {
+  background: #70484f;
+  border-color: #70484f;
+  color: #fff;
+}
+
+.tracking-step-info strong {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  color: #78545a;
+}
+
+.tracking-step-info span {
+  display: block;
+  font-size: 9px;
+  color: #9a6d72;
+  margin-top: 6px;
+}
+
+.tracking-refresh-note {
+  margin: 22px 0 0;
+  color: #a08e8c;
+  font-size: 10px;
+  text-align: center;
+}
+
+.tracking-cancelled {
+  padding: 20px;
+  background: #f5e8e7;
+  color: #a14f50;
+  text-align: center;
+}
+
+/* ORDER ITEMS */
+
+.order-product {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 18px 0;
+  border-bottom: 1px solid #eee6e2;
+}
+
+.order-product:last-child {
+  border-bottom: none;
+}
+
+.order-product img {
+  width: 85px;
+  height: 100px;
+  object-fit: cover;
+  background: #f5eeeb;
+}
+
+.order-product-info {
+  flex: 1;
+}
+
+.order-product-info h3 {
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-weight: 400;
+  color: #50383d;
+  margin: 0 0 9px;
+}
+
+.order-product-info p {
+  font-size: 11px;
+  color: #88777a;
+  margin: 5px 0;
+}
+
+.order-product > strong {
+  font-size: 13px;
+  color: #604248;
+}
+
+/* DELIVERY ADDRESS */
+
+.order-delivery-address {
+  padding: 5px 0;
+}
+
+.order-delivery-address strong {
+  color: #604248;
+  font-size: 13px;
+}
+
+.order-delivery-address p {
+  color: #88777a;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 7px 0;
+}
+
+/* PAYMENT SUMMARY */
+
+.order-payment > p {
+  color: #88777a;
+  font-size: 12px;
+  margin: 8px 0;
+}
+
+.order-payment .order-summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 11px 0;
+  border-bottom: 1px solid #f0e9e5;
+  color: #77676a;
+  font-size: 12px;
+}
+
+.order-payment .order-summary-row span:last-child {
+  color: #50383d;
+  text-align: right;
+  font-weight: 500;
+}
+
+.order-payment .order-grand-total {
+  margin-top: 8px;
+  padding: 17px 15px;
+  border: none;
+  background: #f4e9e8;
+  color: #50383d;
+  font-size: 14px;
+}
+
+.order-payment .order-grand-total strong:last-child {
+  font-size: 17px;
+  color: #70484f;
+}
+
+/* CANCEL AND RETURN BUTTONS */
+
+.order-cancel-button {
+  display: block;
+  min-width: 155px;
+  margin: 25px 0 0 auto;
+  padding: 13px 22px;
+  border: 1px solid #70484f;
+  background: #70484f;
+  color: #fff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 11px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.order-cancel-button:hover {
+  background: #503239;
+  border-color: #503239;
+}
+
+.order-cancel-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.checkout-error {
+  padding: 13px 16px;
+  background: #f5e8e7;
+  border: 1px solid #e6c9c7;
+  color: #a14f50;
+  font-size: 12px;
+  margin: 20px 0;
+}
+
+/* RETURN REQUEST */
+
+.order-detail-section p {
+  line-height: 1.7;
+}
+
+.order-detail-section strong {
+  color: #604248;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .order-details-page {
+    padding: 35px 5% 75px;
+  }
+
+  .order-details-heading {
+    padding: 35px 10px;
+  }
+
+  .order-detail-section {
+    padding: 22px 18px;
+  }
+
+  .order-detail-section h2 {
+    font-size: 22px;
+  }
+
+  .tracking-timeline {
+    gap: 5px;
+  }
+
+  .tracking-step-info strong {
+    font-size: 9px;
+  }
+
+  .tracking-step-info span {
+    font-size: 8px;
+  }
+
+  .tracking-marker {
+    width: 28px;
+    height: 28px;
+    font-size: 10px;
+  }
+
+  .order-product {
+    gap: 13px;
+  }
+
+  .order-product img {
+    width: 65px;
+    height: 80px;
+  }
+
+  .order-product-info h3 {
+    font-size: 14px;
+  }
+
+  .order-product > strong {
+    font-size: 11px;
+  }
+
+  .order-payment .order-summary-row {
+    font-size: 11px;
+  }
+
+  .order-payment .order-grand-total {
+    font-size: 12px;
+  }
+
+  .order-cancel-button {
+    width: 100%;
+    margin-top: 18px;
+  }
+}

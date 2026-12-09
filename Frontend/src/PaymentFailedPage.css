@@ -1,0 +1,136 @@
+
+.payment-result-page {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 85px 20px;
+  background: #faf6f5;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.payment-result-card {
+  position: relative;
+  width: 100%;
+  max-width: 680px;
+  padding: 75px 55px;
+  text-align: center;
+  background: #fffdfc;
+  border: 1px solid #eadcde;
+  box-shadow: 0 20px 60px rgba(75, 35, 48, 0.07);
+}
+
+.payment-result-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 75px;
+  height: 3px;
+  background: #713b4c;
+}
+
+.payment-result-icon {
+  width: 82px;
+  height: 82px;
+  margin: 0 auto 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #a87987;
+  border-radius: 50%;
+  color: #713b4c;
+  font-size: 38px;
+  background: #fbf3f4;
+}
+
+.payment-result-card h1 {
+  margin: 0 0 18px;
+  color: #492b35;
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 5vw, 45px);
+  font-weight: 400;
+  letter-spacing: -0.5px;
+}
+
+.payment-result-card p {
+  max-width: 460px;
+  margin: 0 auto;
+  color: #817078;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.payment-order-id {
+  margin: 35px 0 30px;
+  padding: 19px;
+  background: #faf3f4;
+  border: 1px solid #eddddf;
+  color: #603746;
+  font-size: 13px;
+  letter-spacing: 1.2px;
+}
+
+.payment-order-id strong {
+  color: #713b4c;
+}
+
+.payment-result-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 35px;
+}
+
+.payment-result-actions a {
+  min-width: 180px;
+  padding: 16px 24px;
+  text-decoration: none;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.7px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.payment-primary-btn {
+  background: #713b4c;
+  color: #fff;
+  border: 1px solid #713b4c;
+}
+
+.payment-primary-btn:hover {
+  background: #542b39;
+  border-color: #542b39;
+}
+
+.payment-secondary-btn {
+  color: #713b4c;
+  border: 1px solid #b9909a;
+  background: transparent;
+}
+
+.payment-secondary-btn:hover {
+  background: #f8edef;
+  border-color: #713b4c;
+}
+
+@media (max-width: 600px) {
+  .payment-result-page {
+    padding: 55px 16px;
+  }
+
+  .payment-result-card {
+    padding: 55px 22px;
+  }
+
+  .payment-result-actions {
+    flex-direction: column;
+  }
+
+  .payment-result-actions a {
+    width: 100%;
+  }
+}
