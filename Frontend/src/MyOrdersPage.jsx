@@ -249,6 +249,11 @@ useEffect(() => {
                     <span className="order-label">PAYMENT METHOD</span>
                     <p>{order.payment_method || 'Not specified'}</p>
                   </div>
+
+                  <div className="order-payment-block">
+                    <span className="order-label">PAYMENT STATUS</span>
+                    <p>{formatStatus(order.payment_status || 'Pending')}</p>
+                  </div>
                 </div>
 
                 <div className="order-view-details">

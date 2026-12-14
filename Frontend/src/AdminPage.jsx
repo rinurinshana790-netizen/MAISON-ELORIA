@@ -531,9 +531,16 @@ const uploadProfilePhoto = async () => {
 
       const baseURL = import.meta.env.VITE_API_URL || '/api';
 
+      const tabToken = sessionStorage.getItem('eloria_tab_token');
+
       const response = await fetch(
         `${baseURL}/admin/sales-report/?${params.toString()}`,
-        { credentials: 'include' }
+        {
+          credentials: 'include',
+          headers: tabToken
+            ? { Authorization: `Bearer ${tabToken}` }
+            : {}
+        }
       );
 
       if (!response.ok) {
